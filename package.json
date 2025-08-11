@@ -1,0 +1,16 @@
+{
+  "name": "upwork-connects-manager",
+  "version": "1.0.0",
+  "description": "CLI tool to manage Upwork connects",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "axios": "^1.6.7",
+    "dotenv": "^16.3.1"
+  },
+  "license": "MIT"
+}
